@@ -13,3 +13,10 @@ When you create a **branch off** the **master branch**, you’re making a **copy
 Here at GitHub, our developers, writers, and designers use branches for keeping bug fixes and feature work separate from our master (production) branch. When a change is ready, they merge their branch into master.
 
 ![Branching Img](https://guides.github.com/activities/hello-world/branching.png)
+
+
+### commit
+
+On GitHub, **saved changes** are called commits. Each commit has an **associated commit message**, which is a **description explaining why a particular change was made**. 
+
+Commit messages capture the history of your changes, so other contributors can understand what you’ve done and why.
