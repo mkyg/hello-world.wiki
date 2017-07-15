@@ -15,7 +15,7 @@ Here at GitHub, our developers, writers, and designers use branches for keeping 
 ![Branching Img](https://guides.github.com/activities/hello-world/branching.png)
 
 
-### commit
+### Commit
 
 On GitHub, **saved changes** are called commits. Each commit has an associated **commit message**, which is a description explaining **why** a particular **change** was made. 
 
