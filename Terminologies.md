@@ -5,6 +5,7 @@ A repository is usually used to organize a **single project**. Repositories can 
 We recommend including a README, or a file with information about your project. GitHub makes it easy to add one at the same time you create your new repository. It also offers other common options such as a license file.
 
 
+
 ### Branching
 Branching is the way to **work on different versions of a repository at one time**. By default your repository has one branch named **master** which is considered to be the **definitive branch**.
 
