@@ -32,7 +32,7 @@ As soon as you make a commit, you can **open** a **pull request** and start a di
 
 By using GitHub’s [@mention system](https://help.github.com/articles/about-writing-and-formatting-on-github/#text-formatting-toolbar) in your pull request message, you can ask for feedback from specific people or teams, whether they’re down the hall or 10 time zones away.
 
-Look over your changes in the diffs to make sure they’re what you want to submit, then create a Pull request. Finally, it’s time to bring your changes together – **merging** your branch off branch into the master branch.
+Look over your changes in the diffs on the Compare page to make sure they’re what you want to submit, then create a Pull request. Finally, it’s time to bring your changes together – **merging** your branch off branch into the master branch.
 
 You can even open pull requests in your own repository and merge them yourself.
 
